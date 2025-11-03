@@ -1,0 +1,16 @@
+# Core libraries
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.1
+
+# NLP and text processing
+nltk==3.9.1
+wordcloud==1.9.3
+
+# App and visualization
+streamlit==1.37.1
+matplotlib==3.9.2
+
+# Utility
+joblib==1.4.2
+requests==2.32.3
